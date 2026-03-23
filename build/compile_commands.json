@@ -1,0 +1,7 @@
+[
+{
+  "directory": "/mnt/c/Users/shiva/Documents/Full_Stack_Projects/web-server/build",
+  "command": "/usr/bin/c++   -g -o CMakeFiles/server.dir/src/main.cpp.o -c /mnt/c/Users/shiva/Documents/Full_Stack_Projects/web-server/src/main.cpp",
+  "file": "/mnt/c/Users/shiva/Documents/Full_Stack_Projects/web-server/src/main.cpp"
+}
+]
